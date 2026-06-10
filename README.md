@@ -113,9 +113,4 @@ plaintext
 
 ---
 
-### 推送 GitHub 前的补充建议：
-1.  **创建 `requirements.txt`**：导出你的依赖包，方便他人一键安装
-    ```bash
-    pip freeze > requirements.txt
-创建 .gitignore：忽略 .env、venv/、__pycache__/、logs/、chroma_db/ 等文件 / 目录
-替换占位信息：把 你的用户名、你的项目名 替换成真实信息
+
