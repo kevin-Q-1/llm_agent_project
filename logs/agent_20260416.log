@@ -1,0 +1,352 @@
+2026-04-16 08:51:05,870 - agent - INFO - logger_handler.py:68 - 信息日志
+2026-04-16 08:51:05,870 - agent - ERROR - logger_handler.py:69 - 错误日志
+2026-04-16 08:51:05,870 - agent - WARNING - logger_handler.py:70 - 警告日志
+2026-04-16 08:51:05,870 - agent - DEBUG - logger_handler.py:71 - 调试日志
+2026-04-16 16:50:15,368 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问.pdf加载失败：'ChatTongyi' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ChatTongyi' object has no attribute 'embed_documents'
+2026-04-16 16:50:15,389 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问2.txt加载失败：Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 80, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 59, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\utils\file_handler.py", line 58, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问2.txt
+2026-04-16 16:50:15,391 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫拖一体机器人100问.txt加载失败：Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 80, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 59, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\utils\file_handler.py", line 58, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\扫拖一体机器人100问.txt
+2026-04-16 16:50:15,393 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\故障排除.txt加载失败：Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 80, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 59, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\utils\file_handler.py", line 58, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\故障排除.txt
+2026-04-16 16:50:15,394 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\维护保养.txt加载失败：Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 80, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 59, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\utils\file_handler.py", line 58, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\维护保养.txt
+2026-04-16 16:50:15,396 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\选购指南.txt加载失败：Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 80, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 59, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\utils\file_handler.py", line 58, in txt_loader
+    return TextLoader(filepath).load()
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Python_project\AI大模型与智能体开发Agent项目\data\选购指南.txt
+2026-04-16 16:52:10,411 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问.pdf加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:10,590 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问2.txt加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:10,748 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫拖一体机器人100问.txt加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:10,915 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\故障排除.txt加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:11,083 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\维护保养.txt加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:11,207 - agent - ERROR - vector_store.py:101 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\选购指南.txt加载失败：status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+Traceback (most recent call last):
+  File "D:\Python_project\AI大模型与智能体开发Agent项目\rag\vector_store.py", line 93, in load_document
+    self.vector_store.add_documents(split_document)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_core\vectorstores\base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_chroma\vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 155, in embed_documents
+    embeddings = embed_with_retry(
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 83, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "D:\Anaconda\envs\pyth310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "D:\Anaconda\envs\pyth310\lib\site-packages\langchain_community\embeddings\dashscope.py", line 70, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: Model not exist.
+2026-04-16 16:52:55,105 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问.pdf 内容加载成功
+2026-04-16 16:52:57,819 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫地机器人100问2.txt 内容加载成功
+2026-04-16 16:53:01,268 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\扫拖一体机器人100问.txt 内容加载成功
+2026-04-16 16:53:07,521 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\故障排除.txt 内容加载成功
+2026-04-16 16:53:10,875 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\维护保养.txt 内容加载成功
+2026-04-16 16:53:15,498 - agent - INFO - vector_store.py:98 - [加载知识库]D:\Python_project\AI大模型与智能体开发Agent项目\data\选购指南.txt 内容加载成功
+2026-04-16 17:10:34,155 - agent - ERROR - prompt_loader.py:28 - [load_rag_prompts]解析RAG总结提示词出错:[Errno 2] No such file or directory: 'D:\\Python_project\\AI大模型与智能体开发Agent项目\\prompts/rag_summary_prompt.txt'
+2026-04-16 17:48:56,838 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-16 17:48:56,838 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下如何保养
+2026-04-16 17:49:00,938 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-04-16 17:49:00,938 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-16 17:49:00,939 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-04-16 17:49:00,940 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-16 17:49:00,940 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 北京
+2026-04-16 17:49:05,293 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-16 17:49:05,294 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '北京'}
+2026-04-16 17:49:05,296 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-16 17:49:05,296 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-16 17:49:05,297 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市北京的天气是晴天,天气温度是25度,天气风速是10米/秒,天气湿度是60%,最近6小时降雨概率极低
+2026-04-16 17:51:30,636 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-16 17:51:30,636 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-16 17:51:34,474 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-04-16 17:51:34,474 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-16 17:51:34,475 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-04-16 17:51:34,476 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-16 17:51:34,476 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1007
+2026-04-16 17:51:42,846 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-16 17:51:42,846 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-16 17:51:42,846 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-16 17:51:42,848 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-16 17:51:42,848 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-08
+2026-04-16 17:51:50,389 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-04-16 17:51:50,389 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-16 17:51:50,390 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-16 17:51:50,390 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-04-16 17:51:50,390 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-08'}
+2026-04-16 17:51:50,392 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-04-16 17:51:50,393 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-16 17:51:50,393 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "55㎡一居 | 独居 | 复合地板", "效率": "覆盖率:88%\\n日均清扫:33㎡\\n沿边清扫漏扫增多", "耗材": "滤网寿命:剩余70天\\n尘盒清理:每3天", "对比": "清洁效率优于65%小户型用户"}
